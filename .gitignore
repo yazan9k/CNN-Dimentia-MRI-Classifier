@@ -1,0 +1,38 @@
+# Data folders
+data/
+oasis_slices/
+disc1/
+images/
+*.tar
+*.tar.gz
+*.zip
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated files
+*.png
+*.jpg
+*.jpeg
+*.csv
+dementia_pipeline_results.png
+metadata.csv
+
